@@ -22,3 +22,7 @@
 ## Certificates
 - [Stop Paying For SSL Certificates You Don't Need](https://www.tinfoilsecurity.com/blog/stop-paying-for-ssl-certificates-you-dont-need-openssl-ca-tutorial-guide-how-to)
 - [Create a self-signed certificate using ruby-openssl](https://gist.github.com/nickyp/886884)
+
+## Key Escrow and Splitting
+- [In depth security: splitting key in different places](http://security.stackexchange.com/questions/24024/in-depth-security-splitting-key-in-different-places)
+- [Key splitting](http://crypto.stackexchange.com/questions/1048/how-to-require-two-keyholders-to-decrypt-a-document)
