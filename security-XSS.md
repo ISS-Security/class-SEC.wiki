@@ -1,7 +1,16 @@
 # Cross Site Scripting (XSS)
 
 ### XSS Concepts
-- []
+- [Cross-site Scripting (XSS) Attack](http://www.acunetix.com/websitesecurity/cross-site-scripting/)
+  - What is Cross-site Scripting?
+  - The Theory of XSS
+  - XSS Attack Vectors
+  - Is your site vulnerable to Cross-site Scripting?
+  - Example of a Cross-site Scripting Attack
+
+### XSS Javascript helpers
+- [How to use getElementById to get the elements in a form](http://www.javascript-coder.com/javascript-form/getelementbyid-form.phtml)
+
 ### XSS Prevention
 - [Prevention Examples](http://www.lauradhamilton.com/how-to-prevent-xss)
   - Example of XSS in Sinatra
