@@ -14,7 +14,7 @@
 
 ## Hashing
 - Non-password Hashing
-  - [Cryptography Or: How I Learned to Stop Worrying, and Love AES](http://rubylearning.com/blog/2011/07/18/cryptography-or-how-i-learned-to-stop-worrying-and-love-aes/)
+  - [Cryptography O:r How I Learned to Stop Worrying, and Love AES](http://rubylearning.com/blog/2011/07/18/cryptography-or-how-i-learned-to-stop-worrying-and-love-aes/)
 - Password Hashing
   - password storage strategies
     - [3 Wrong Ways to Store a Password][http://adambard.com/blog/3-wrong-ways-to-store-a-password/]
