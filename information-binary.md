@@ -11,3 +11,5 @@
   - [Bitmask and Bitwise Operations in Ruby](http://www.58bits.com/blog/2012/05/29/bitmask-and-bitwise-operations-in-ruby)
 - Advanced
   - [Ruby Shift vs Multiply](http://frankywahl.github.io/blogposts/2015/03/01/shift-multiply.html)
+- Packing Bits
+  - [Ruby pack unpack](http://blog.bigbinary.com/2011/07/20/ruby-pack-unpack.html)

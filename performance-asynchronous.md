@@ -7,6 +7,14 @@
     - Thread pooling: plain ruby vs. Celluloid gem
     - Background jobs: Sidekiq/Redis vs.
   - [Threads in Ruby](http://www.sitepoint.com/threads-ruby/)
+  - [Ruby Threads and Processes](http://phrogz.net/programmingruby/tut_threads.html)
+    - Creating Ruby Threads
+    - Threads and Exceptions
+    - Mutual Exclusion (Mutex)
+
+- Concurrent Patterns
+  - [`concurrent-ruby` gem](http://ruby-concurrency.github.io/concurrent-ruby/file.thread_pools.html)
+  - 
 
 ## Workers
 - Sidekiq
