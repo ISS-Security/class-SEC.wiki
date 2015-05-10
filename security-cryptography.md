@@ -21,10 +21,10 @@
     - [How to store salt?](http://security.stackexchange.com/questions/17421/how-to-store-salt)
   - password hashing algorithms
     - [Enough With the Salts: Updates on Secure Password Schemes](http://chargen.matasano.com/chargen/2015/3/26/enough-with-the-salts-updates-on-secure-password-schemes.html)
+      - key-stretching hash algorithms
       - scrypt vs. bcrypt vs. PBKDF2
     - [Scrypt for Ruby](https://github.com/pbhogan/scrypt)
-
-
+    - [RbNaCl: Password Hashing (Scrypt)](https://github.com/cryptosphere/rbnacl/wiki/Password-Hashing)
 
 ## Certificates
 - [Stop Paying For SSL Certificates You Don't Need](https://www.tinfoilsecurity.com/blog/stop-paying-for-ssl-certificates-you-dont-need-openssl-ca-tutorial-guide-how-to)
