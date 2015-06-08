@@ -3,19 +3,32 @@
   This file is statically generated and will be overwritten frequently
   Use `rake sidebar` to autogenerate based on directory contents
 -->
+- Authentication
+  - [[ User Login | authentication user_login ]]
+- Authorization
+  - [[ Cancan | authorization cancan ]]
 - [[ Home | Home ]]
 - Information
   - [[ Binary | information binary ]]
   - [[ Encoding | information encoding ]]
+  - [[ Validation | information validation ]]
 - Performance
   - [[ Asynchronous | performance asynchronous ]]
   - [[ CDN | performance CDN ]]
+  - [[ Load Testing | performance load_testing ]]
+- Protocols
+  - [[ Email | protocols email ]]
+  - [[ JWT | protocols JWT ]]
+  - [[ OAuth | protocols OAuth ]]
+  - [[ TLS SSL | protocols TLS_SSL ]]
 - Resource
   - Confidentiality
     - [[ SSL | resource confidentiality SSL ]]
 - Security
   - [[ Authentication | security authentication ]]
   - [[ Cryptography | security cryptography ]]
+  - Injection
+    - [[ Taint And Trust | security injection taint_and_trust ]]
   - [[ XSS | security XSS ]]
 - Services
   - [[ Management | services management ]]
