@@ -1,5 +1,28 @@
 # Authentication
 
+## Authentication Strategies
+### Password based authentication
+- Password Hashing
+  - password hashing algorithms
+    - [Enough With the Salts: Updates on Secure Password Schemes](http://chargen.matasano.com/chargen/2015/3/26/enough-with-the-salts-updates-on-secure-password-schemes.html)
+      - key-stretching hash algorithms
+      - scrypt vs. bcrypt vs. PBKDF2
+  - [Scrypt](http://en.wikipedia.org/wiki/Scrypt)
+    - [Scrypt for Ruby](https://github.com/pbhogan/scrypt)
+    - [RbNaCl: Password Hashing (Scrypt)](https://github.com/cryptosphere/rbnacl/wiki/Password-Hashing)
+  - Password storage strategies
+    - [3 Wrong Ways to Store a Password][http://adambard.com/blog/3-wrong-ways-to-store-a-password/]
+    - [How to store salt?](http://security.stackexchange.com/questions/17421/how-to-store-salt)
+- Password Strategies
+  - [XKCD: Password Strength](https://xkcd.com/936/)
+
+### HTTP Authentication Strategies
+- [Sinatara and HTTP Auth (Basic/Digest)](http://recipes.sinatrarb.com/p/middleware/rack_auth_basic_and_digest)
+- [HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication)
+  - [Sinatra HTTP Basic Authentication](http://stackoverflow.com/questions/21540582/sinatra-http-basic-authentication-get-user-and-keep-to-use-inside-routes)
+- HTTP Digest Authentication
+  - [Digest access authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
+
 ## Authentication Gems
 ### Warden
 - [Sinatra Warden Example](https://github.com/sklise/sinatra-warden-example)

@@ -16,13 +16,11 @@
 - Non-password Hashing
   - [Cryptography O:r How I Learned to Stop Worrying, and Love AES](http://rubylearning.com/blog/2011/07/18/cryptography-or-how-i-learned-to-stop-worrying-and-love-aes/)
 - Password Hashing
-  - password storage strategies
-    - [3 Wrong Ways to Store a Password][http://adambard.com/blog/3-wrong-ways-to-store-a-password/]
-    - [How to store salt?](http://security.stackexchange.com/questions/17421/how-to-store-salt)
   - password hashing algorithms
     - [Enough With the Salts: Updates on Secure Password Schemes](http://chargen.matasano.com/chargen/2015/3/26/enough-with-the-salts-updates-on-secure-password-schemes.html)
       - key-stretching hash algorithms
       - scrypt vs. bcrypt vs. PBKDF2
+  - [Scrypt](http://en.wikipedia.org/wiki/Scrypt)
     - [Scrypt for Ruby](https://github.com/pbhogan/scrypt)
     - [RbNaCl: Password Hashing (Scrypt)](https://github.com/cryptosphere/rbnacl/wiki/Password-Hashing)
 

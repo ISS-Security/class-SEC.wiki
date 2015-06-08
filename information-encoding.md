@@ -1,5 +1,7 @@
 # Information Encoding
 
+## Base64
+- [Overview of Base64](http://en.wikipedia.org/wiki/Base64)
 
 ## Encryption
 - [PGP and YOU](http://robots.thoughtbot.com/pgp-and-you)

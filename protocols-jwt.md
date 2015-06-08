@@ -1,0 +1,23 @@
+
+### JWT: tokens for authentication and authorization
+- Overview
+  - [The Anatomy of a JSON Web Token](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token)
+  - [JSON Web Token: The Useful Little Standard You Haven't Heard About](http://www.intridea.com/blog/2013/11/7/json-web-token-the-useful-little-standard-you-haven-t-heard-about)  
+  - [Json Web Tokens: Introduction](http://angular-tips.com/blog/2014/05/json-web-tokens-introduction/)
+- JWT and Authentication
+  - [The Ins and Outs of Token Based Authentication](https://scotch.io/tutorials/the-ins-and-outs-of-token-based-authentication)
+- JWT and Authorization (tokens)
+  - [Using JSON Web Tokens as API Keys](https://auth0.com/blog/2014/12/02/using-json-web-tokens-as-api-keys/)
+- JWT and statelessness
+  - [Stateless tokens with JWT](http://jonatan.nilsson.is/stateless-tokens-with-jwt/)
+- Examples and Testing:
+  - [Overview of Tokens: jwt.io](http://jwt.io)
+  - [Sinatra example](https://github.com/nickdufresne/jwt-sinatra-example/blob/master/app.rb)
+- JWT in detail
+  - [Use JWT the Right Way!](https://stormpath.com/blog/jwt-the-right-way/)
+- JWT and Single Page Applications
+  - [Where to Store Your JWTs - Cookies vs HTML5 Web Storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/)
+- JWT and Ruby
+  - [ruby-jwt gem: JSON Web Token implementation in Ruby](https://github.com/progrium/ruby-jwt)
+  - [JSON::JWT gem](https://github.com/nov/json-jwt)
+    - implements JWE for encryption/signing
