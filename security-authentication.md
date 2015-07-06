@@ -1,6 +1,16 @@
 # Authentication
 
 ## Authentication Strategies
+
+### HTTP Authentication Strategies
+- [Sinatara and HTTP Auth (Basic/Digest)](http://recipes.sinatrarb.com/p/middleware/rack_auth_basic_and_digest)
+- [HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication)
+  - [Sinatra HTTP Basic Authentication](http://stackoverflow.com/questions/21540582/sinatra-http-basic-authentication-get-user-and-keep-to-use-inside-routes)
+  - [Why HTTP Basic Auth is Bad](http://adrianotto.com/2013/02/why-http-basic-auth-is-bad/)
+  - [Why the Hell Does your API Still Use Basic Auth?](http://swaggadocio.com/post/48223179207/why-the-hell-does-your-api-still-use-http-basic)
+- HTTP Digest Authentication
+  - [Digest access authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
+
 ### Password based authentication
 - Password Hashing
   - password hashing algorithms
@@ -15,13 +25,6 @@
     - [How to store salt?](http://security.stackexchange.com/questions/17421/how-to-store-salt)
 - Password Strategies
   - [XKCD: Password Strength](https://xkcd.com/936/)
-
-### HTTP Authentication Strategies
-- [Sinatara and HTTP Auth (Basic/Digest)](http://recipes.sinatrarb.com/p/middleware/rack_auth_basic_and_digest)
-- [HTTP Basic Authentication](http://en.wikipedia.org/wiki/Basic_access_authentication)
-  - [Sinatra HTTP Basic Authentication](http://stackoverflow.com/questions/21540582/sinatra-http-basic-authentication-get-user-and-keep-to-use-inside-routes)
-- HTTP Digest Authentication
-  - [Digest access authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
 
 ## Authentication Gems
 ### Warden
